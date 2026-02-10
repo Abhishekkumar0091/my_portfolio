@@ -1,0 +1,809 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abhishek Kumar - Java Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: "#667eea",
+              secondary: "#764ba2",
+              dark: "#0a0a0a",
+              darkGray: "#1a1a1a",
+              mediumGray: "#2a2a2a",
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body class="bg-dark">
+    <!-- Navigation -->
+    <nav
+      id="navbar"
+      class="fixed w-full top-0 z-50 transition-all duration-500 backdrop-blur-md"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-16">
+          <div class="text-2xl font-bold">
+            <span class="animated-text-gradient">AK</span>
+          </div>
+
+          <!-- Desktop Menu -->
+          <div class="hidden md:flex space-x-8">
+            <a
+              href="#home"
+              class="nav-link text-gray-300 hover:text-white transition transform hover:scale-110"
+              >Home</a
+            >
+            <a
+              href="#about"
+              class="nav-link text-gray-300 hover:text-white transition transform hover:scale-110"
+              >About</a
+            >
+            <a
+              href="#skills"
+              class="nav-link text-gray-300 hover:text-white transition transform hover:scale-110"
+              >Skills</a
+            >
+            <a
+              href="#projects"
+              class="nav-link text-gray-300 hover:text-white transition transform hover:scale-110"
+              >Projects</a
+            >
+            <a
+              href="#education"
+              class="nav-link text-gray-300 hover:text-white transition transform hover:scale-110"
+              >Education</a
+            >
+            <a
+              href="#contact"
+              class="nav-link text-gray-300 hover:text-white transition transform hover:scale-110"
+              >Contact</a
+            >
+          </div>
+
+          <!-- Mobile Menu Button -->
+          <button
+            id="mobile-menu-btn"
+            class="md:hidden text-white transform hover:scale-110 transition"
+          >
+            <i class="fas fa-bars text-2xl"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="hidden md:hidden glass">
+        <div class="px-2 pt-2 pb-3 space-y-1">
+          <a
+            href="#home"
+            class="mobile-nav-link block px-3 py-2 text-gray-300 hover:bg-white/10 hover:text-white rounded transform hover:scale-105 transition"
+            >Home</a
+          >
+          <a
+            href="#about"
+            class="mobile-nav-link block px-3 py-2 text-gray-300 hover:bg-white/10 hover:text-white rounded transform hover:scale-105 transition"
+            >About</a
+          >
+          <a
+            href="#skills"
+            class="mobile-nav-link block px-3 py-2 text-gray-300 hover:bg-white/10 hover:text-white rounded transform hover:scale-105 transition"
+            >Skills</a
+          >
+          <a
+            href="#projects"
+            class="mobile-nav-link block px-3 py-2 text-gray-300 hover:bg-white/10 hover:text-white rounded transform hover:scale-105 transition"
+            >Projects</a
+          >
+          <a
+            href="#education"
+            class="mobile-nav-link block px-3 py-2 text-gray-300 hover:bg-white/10 hover:text-white rounded transform hover:scale-105 transition"
+            >Education</a
+          >
+          <a
+            href="#contact"
+            class="mobile-nav-link block px-3 py-2 text-gray-300 hover:bg-white/10 hover:text-white rounded transform hover:scale-105 transition"
+            >Contact</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section
+      id="home"
+      class="min-h-screen flex items-center justify-center dark-animated-gradient pt-16 relative overflow-hidden grid-background"
+    >
+      <!-- Animated Background Particles -->
+      <div
+        id="particles-container"
+        class="absolute inset-0 overflow-hidden"
+      ></div>
+
+      <div class="text-center text-white px-4 z-10 relative">
+        <div class="mb-8 reveal-scale">
+          <div class="relative inline-block">
+            <div
+              class="absolute inset-0 bg-primary/30 rounded-full blur-2xl morphing-shape"
+            ></div>
+            <img
+              src="my photo.png"
+              alt="Profile"
+              class="w-32 h-32 md:w-40 md:h-40 rounded-full mx-auto border-4 border-primary shadow-2xl mb-6 relative z-10 float-animation glow"
+            />
+          </div>
+        </div>
+        <h1 class="text-4xl md:text-6xl font-bold mb-4 reveal neon-text">
+          Abhishek Kumar
+        </h1>
+        <p
+          class="text-xl md:text-2xl mb-8 reveal typing-cursor text-gray-300"
+          id="typed-text"
+        ></p>
+
+        <div class="flex flex-wrap justify-center gap-4 mb-8 reveal">
+          <a
+            href="tel:8009471194"
+            class="flex items-center gap-2 glass text-white px-6 py-3 rounded-full hover:scale-110 transition transform glow ripple border border-primary/30"
+          >
+            <i class="fas fa-phone text-primary"></i>
+            <span>8009471194</span>
+          </a>
+          <a
+            href="mailto:abhi.vishwakarma0091@gmail.com"
+            class="flex items-center gap-2 glass text-white px-6 py-3 rounded-full hover:scale-110 transition transform glow ripple border border-primary/30"
+          >
+            <i class="fas fa-envelope text-primary"></i>
+            <span>Email</span>
+          </a>
+          <a
+            href="https://drive.google.com/file/d/1hykrU2Uo2xCQnR9JeSPQYYIRPe-4eX6f/view?usp=drive_link"
+            class="flex items-center gap-2 glass text-white px-6 py-3 rounded-full hover:scale-110 transition transform glow ripple border border-primary/30"
+          >
+            <i class="fas fa-envelope text-primary"></i>
+            <span>Resume</span>
+          </a>
+        </div>
+
+        <div class="flex justify-center gap-6 reveal">
+          <a
+            href="https://linkedin.com/in/abhishek-kumar-53062923b"
+            target="_blank"
+            class="text-white hover:scale-125 transition transform glow hover:text-primary"
+          >
+            <i class="fab fa-linkedin text-4xl"></i>
+          </a>
+          <a
+            href="https://github.com/Abhishekkumar0091"
+            target="_blank"
+            class="text-white hover:scale-125 transition transform glow hover:text-primary"
+          >
+            <i class="fab fa-github text-4xl"></i>
+          </a>
+        </div>
+
+        <div class="mt-12">
+          <a href="#about" class="inline-block animate-bounce">
+            <i class="fas fa-chevron-down text-3xl text-primary glow"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-darkGray relative overflow-hidden">
+      <div class="absolute inset-0 opacity-10">
+        <div
+          class="absolute top-20 left-10 w-72 h-72 bg-primary rounded-full filter blur-3xl"
+        ></div>
+        <div
+          class="absolute bottom-20 right-10 w-96 h-96 bg-secondary rounded-full filter blur-3xl"
+        ></div>
+      </div>
+
+      <div class="max-w-6xl mx-auto px-4 relative z-10">
+        <h2
+          class="text-4xl md:text-5xl font-bold text-center mb-12 animated-text-gradient reveal-scale"
+        >
+          About Me
+        </h2>
+
+        <div class="max-w-4xl mx-auto perspective-container">
+          <div
+            class="glass p-1 rounded-xl card-3d reveal-scale glow border border-primary/20"
+          >
+            <div class="bg-mediumGray rounded-lg p-8">
+              <p class="text-lg text-gray-300 leading-relaxed mb-6">
+                I’m
+                <span class="font-semibold text-primary">Abhishek Kumar</span>,
+                a Computer Science Engineering student at the
+                <span class="font-semibold text-primary"
+                  >Institute of Engineering and Technology, Ayodhya</span
+                >, with a strong passion for building end-to-end web
+                applications as a
+                <span class="font-semibold text-primary"
+                  >Java Full Stack Developer</span
+                >.
+              </p>
+
+              <p class="text-lg text-gray-300 leading-relaxed mb-6">
+                I have hands-on experience working with
+                <span class="font-semibold text-primary"
+                  >Core Java, Advanced Java, Servlets, JSP, MySQL</span
+                >, along with frontend technologies like
+                <span class="font-semibold text-primary"
+                  >HTML5, CSS3, Bootstrap, and JavaScript</span
+                >. I enjoy transforming ideas into functional, scalable, and
+                user-friendly applications.
+              </p>
+
+              <p class="text-lg text-gray-300 leading-relaxed">
+                Skilled in
+                <span class="font-semibold text-primary"
+                  >CRUD operations, RESTful APIs, session management,
+                  server-side validation, OOPs, and DSA</span
+                >, I am highly motivated to continuously learn modern tools and
+                frameworks while developing clean, maintainable, and efficient
+                software solutions.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section
+      id="skills"
+      class="py-20 bg-dark relative overflow-hidden grid-background"
+    >
+      <div class="absolute inset-0 opacity-10">
+        <div
+          class="absolute top-40 right-20 w-80 h-80 bg-primary rounded-full filter blur-3xl"
+        ></div>
+      </div>
+
+      <div class="max-w-6xl mx-auto px-4 relative z-10">
+        <h2
+          class="text-4xl md:text-5xl font-bold text-center mb-12 animated-text-gradient reveal-scale"
+        >
+          Technical Skills
+        </h2>
+
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 perspective-container"
+        >
+          <!-- Core Java -->
+          <div
+            class="glass rounded-xl p-6 border-t-4 border-primary card-3d reveal stagger-1 glow transform hover:scale-105 transition duration-300"
+          >
+            <div class="flex items-center mb-4">
+              <i class="fas fa-coffee text-3xl text-primary mr-3"></i>
+              <h3 class="text-xl font-bold text-white">Core Java</h3>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <span
+                class="px-3 py-1 bg-blue-900/30 text-blue-300 rounded-full text-sm border border-blue-500/30 transform hover:scale-110 transition"
+                >OOPs</span
+              >
+              <span
+                class="px-3 py-1 bg-blue-900/30 text-blue-300 rounded-full text-sm border border-blue-500/30 transform hover:scale-110 transition"
+                >Exception Handling</span
+              >
+              <span
+                class="px-3 py-1 bg-blue-900/30 text-blue-300 rounded-full text-sm border border-blue-500/30 transform hover:scale-110 transition"
+                >Collections</span
+              >
+              <span
+                class="px-3 py-1 bg-blue-900/30 text-blue-300 rounded-full text-sm border border-blue-500/30 transform hover:scale-110 transition"
+                >Multithreading</span
+              >
+            </div>
+          </div>
+
+          <!-- Advanced Java & Backend -->
+          <div
+            class="glass rounded-xl p-6 border-t-4 border-purple-600 card-3d reveal stagger-2 glow transform hover:scale-105 transition duration-300"
+          >
+            <div class="flex items-center mb-4">
+              <i class="fas fa-server text-3xl text-purple-500 mr-3"></i>
+              <h3 class="text-xl font-bold text-white">Backend</h3>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <span
+                class="px-3 py-1 bg-purple-900/30 text-purple-300 rounded-full text-sm border border-purple-500/30 transform hover:scale-110 transition"
+                >Servlets</span
+              >
+              <span
+                class="px-3 py-1 bg-purple-900/30 text-purple-300 rounded-full text-sm border border-purple-500/30 transform hover:scale-110 transition"
+                >JSP</span
+              >
+              <span
+                class="px-3 py-1 bg-purple-900/30 text-purple-300 rounded-full text-sm border border-purple-500/30 transform hover:scale-110 transition"
+                >JDBC</span
+              >
+              <span
+                class="px-3 py-1 bg-purple-900/30 text-purple-300 rounded-full text-sm border border-purple-500/30 transform hover:scale-110 transition"
+                >Spring Boot</span
+              >
+              <span
+                class="px-3 py-1 bg-purple-900/30 text-purple-300 rounded-full text-sm border border-purple-500/30 transform hover:scale-110 transition"
+                >Hibernate</span
+              >
+              <span
+                class="px-3 py-1 bg-purple-900/30 text-purple-300 rounded-full text-sm border border-purple-500/30 transform hover:scale-110 transition"
+                >REST APIs</span
+              >
+            </div>
+          </div>
+
+          <!-- Frontend -->
+          <div
+            class="glass rounded-xl p-6 border-t-4 border-green-600 card-3d reveal stagger-3 glow transform hover:scale-105 transition duration-300"
+          >
+            <div class="flex items-center mb-4">
+              <i class="fas fa-code text-3xl text-green-500 mr-3"></i>
+              <h3 class="text-xl font-bold text-white">Frontend</h3>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <span
+                class="px-3 py-1 bg-green-900/30 text-green-300 rounded-full text-sm border border-green-500/30 transform hover:scale-110 transition"
+                >HTML5</span
+              >
+              <span
+                class="px-3 py-1 bg-green-900/30 text-green-300 rounded-full text-sm border border-green-500/30 transform hover:scale-110 transition"
+                >CSS3</span
+              >
+              <span
+                class="px-3 py-1 bg-green-900/30 text-green-300 rounded-full text-sm border border-green-500/30 transform hover:scale-110 transition"
+                >Bootstrap</span
+              >
+              <span
+                class="px-3 py-1 bg-green-900/30 text-green-300 rounded-full text-sm border border-green-500/30 transform hover:scale-110 transition"
+                >JavaScript ES6+</span
+              >
+            </div>
+          </div>
+
+          <!-- Database -->
+          <div
+            class="glass rounded-xl p-6 border-t-4 border-red-600 card-3d reveal stagger-4 glow transform hover:scale-105 transition duration-300"
+          >
+            <div class="flex items-center mb-4">
+              <i class="fas fa-database text-3xl text-red-500 mr-3"></i>
+              <h3 class="text-xl font-bold text-white">Database</h3>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <span
+                class="px-3 py-1 bg-red-900/30 text-red-300 rounded-full text-sm border border-red-500/30 transform hover:scale-110 transition"
+                >MySQL</span
+              >
+            </div>
+          </div>
+
+          <!-- Tools & IDEs -->
+          <div
+            class="glass rounded-xl p-6 border-t-4 border-yellow-600 card-3d reveal stagger-5 glow transform hover:scale-105 transition duration-300"
+          >
+            <div class="flex items-center mb-4">
+              <i class="fas fa-tools text-3xl text-yellow-500 mr-3"></i>
+              <h3 class="text-xl font-bold text-white">Tools & IDEs</h3>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <span
+                class="px-3 py-1 bg-yellow-900/30 text-yellow-300 rounded-full text-sm border border-yellow-500/30 transform hover:scale-110 transition"
+                >Git</span
+              >
+              <span
+                class="px-3 py-1 bg-yellow-900/30 text-yellow-300 rounded-full text-sm border border-yellow-500/30 transform hover:scale-110 transition"
+                >GitHub</span
+              >
+              <span
+                class="px-3 py-1 bg-yellow-900/30 text-yellow-300 rounded-full text-sm border border-yellow-500/30 transform hover:scale-110 transition"
+                >VS Code</span
+              >
+              <span
+                class="px-3 py-1 bg-yellow-900/30 text-yellow-300 rounded-full text-sm border border-yellow-500/30 transform hover:scale-110 transition"
+                >IntelliJ IDEA</span
+              >
+              <span
+                class="px-3 py-1 bg-yellow-900/30 text-yellow-300 rounded-full text-sm border border-yellow-500/30 transform hover:scale-110 transition"
+                >Eclipse</span
+              >
+            </div>
+          </div>
+
+          <!-- Data Structures -->
+          <div
+            class="glass rounded-xl p-6 border-t-4 border-indigo-600 card-3d reveal stagger-6 glow transform hover:scale-105 transition duration-300"
+          >
+            <div class="flex items-center mb-4">
+              <i
+                class="fas fa-project-diagram text-3xl text-indigo-500 mr-3"
+              ></i>
+              <h3 class="text-xl font-bold text-white">Data Structures</h3>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <span
+                class="px-3 py-1 bg-indigo-900/30 text-indigo-300 rounded-full text-sm border border-indigo-500/30 transform hover:scale-110 transition"
+                >Arrays</span
+              >
+              <span
+                class="px-3 py-1 bg-indigo-900/30 text-indigo-300 rounded-full text-sm border border-indigo-500/30 transform hover:scale-110 transition"
+                >Stack</span
+              >
+              <span
+                class="px-3 py-1 bg-indigo-900/30 text-indigo-300 rounded-full text-sm border border-indigo-500/30 transform hover:scale-110 transition"
+                >Queue</span
+              >
+              <span
+                class="px-3 py-1 bg-indigo-900/30 text-indigo-300 rounded-full text-sm border border-indigo-500/30 transform hover:scale-110 transition"
+                >Linked List</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-darkGray relative overflow-hidden">
+      <div class="absolute inset-0 opacity-10">
+        <div
+          class="absolute top-20 left-20 w-96 h-96 bg-secondary rounded-full filter blur-3xl"
+        ></div>
+      </div>
+
+      <div class="max-w-6xl mx-auto px-4 relative z-10">
+        <h2
+          class="text-4xl md:text-5xl font-bold text-center mb-12 animated-text-gradient reveal-scale"
+        >
+          Featured Projects
+        </h2>
+
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 gap-8 perspective-container"
+        >
+          <!-- Project 1 -->
+
+          <div
+            class="relative group glass rounded-xl overflow-hidden card-3d reveal-left glow transform hover:scale-105 transition duration-500 border border-primary/20"
+          >
+            <!-- 🔗 LINK HINT -->
+            <a
+              href="https://your-project-link.com"
+              target="_blank"
+              class="absolute bottom-4 right-4 z-10 px-5 py-2 bg-primary text-white text-sm font-semibold rounded-full shadow-lg opacity-0 group-hover:opacity-100 transition duration-300"
+            >
+              View Project →
+            </a>
+
+            <div
+              class="bg-gradient-to-r from-primary to-secondary p-6 text-white"
+            >
+              <h3 class="text-2xl font-bold mb-2">Library Management System</h3>
+              <p class="text-sm opacity-90">Full Stack Web Application</p>
+            </div>
+
+            <div class="p-6 bg-mediumGray">
+              <div class="mb-4">
+                <p class="font-semibold text-primary mb-2">Tech Stack:</p>
+                <div class="flex flex-wrap gap-2">
+                  <span
+                    class="px-3 py-1 bg-gray-800 text-gray-300 rounded-full text-sm border border-gray-700 transform hover:scale-110 transition"
+                    >HTML</span
+                  >
+                  <span
+                    class="px-3 py-1 bg-gray-800 text-gray-300 rounded-full text-sm border border-gray-700 transform hover:scale-110 transition"
+                    >CSS</span
+                  >
+                  <span
+                    class="px-3 py-1 bg-gray-800 text-gray-300 rounded-full text-sm border border-gray-700 transform hover:scale-110 transition"
+                    >JavaScript</span
+                  >
+                  <span
+                    class="px-3 py-1 bg-gray-800 text-gray-300 rounded-full text-sm border border-gray-700 transform hover:scale-110 transition"
+                    >Java</span
+                  >
+                  <span
+                    class="px-3 py-1 bg-gray-800 text-gray-300 rounded-full text-sm border border-gray-700 transform hover:scale-110 transition"
+                    >MySQL</span
+                  >
+                </div>
+              </div>
+
+              <ul class="space-y-2 text-gray-300">
+                <li
+                  class="flex items-start transform hover:translate-x-2 transition"
+                >
+                  <i class="fas fa-check-circle text-primary mr-2 mt-1"></i>
+                  <span>Implemented CRUD operations for book management</span>
+                </li>
+                <li
+                  class="flex items-start transform hover:translate-x-2 transition"
+                >
+                  <i class="fas fa-check-circle text-primary mr-2 mt-1"></i>
+                  <span>Secure admin login and authentication</span>
+                </li>
+                <li
+                  class="flex items-start transform hover:translate-x-2 transition"
+                >
+                  <i class="fas fa-check-circle text-primary mr-2 mt-1"></i>
+                  <span>Book availability tracking system</span>
+                </li>
+                <li
+                  class="flex items-start transform hover:translate-x-2 transition"
+                >
+                  <i class="fas fa-check-circle text-primary mr-2 mt-1"></i>
+                  <span>Issue and return management using Servlets & JSP</span>
+                </li>
+                <li
+                  class="flex items-start transform hover:translate-x-2 transition"
+                >
+                  <i class="fas fa-check-circle text-primary mr-2 mt-1"></i>
+                  <span>Efficient database handling with MySQL</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+           <div
+            class="relative group glass rounded-xl overflow-hidden card-3d reveal-left glow transform hover:scale-105 transition duration-500 border border-primary/20"
+          >
+            <!-- 🔗 LINK HINT -->
+            <a
+              href="https://your-project-link.com"
+              target="_blank"
+              class="absolute bottom-4 right-4 z-10 px-5 py-2 bg-primary text-white text-sm font-semibold rounded-full shadow-lg opacity-0 group-hover:opacity-100 transition duration-300"
+            >
+              View Project →
+            </a>
+            <div
+              class="bg-gradient-to-r from-green-500 to-teal-500 p-6 text-white"
+            >
+              <h3 class="text-2xl font-bold mb-2">Smart Currency Converter</h3>
+              <p class="text-sm opacity-90">Real-time Currency Exchange App</p>
+            </div>
+            <div class="p-6 bg-mediumGray">
+              <div class="mb-4">
+                <p class="font-semibold text-green-400 mb-2">Tech Stack:</p>
+                <div class="flex flex-wrap gap-2">
+                  <span
+                    class="px-3 py-1 bg-gray-800 text-gray-300 rounded-full text-sm border border-gray-700 transform hover:scale-110 transition"
+                    >HTML</span
+                  >
+                  <span
+                    class="px-3 py-1 bg-gray-800 text-gray-300 rounded-full text-sm border border-gray-700 transform hover:scale-110 transition"
+                    >CSS</span
+                  >
+                  <span
+                    class="px-3 py-1 bg-gray-800 text-gray-300 rounded-full text-sm border border-gray-700 transform hover:scale-110 transition"
+                    >JavaScript</span
+                  >
+                  <span
+                    class="px-3 py-1 bg-gray-800 text-gray-300 rounded-full text-sm border border-gray-700 transform hover:scale-110 transition"
+                    >API Integration</span
+                  >
+                </div>
+              </div>
+              <ul class="space-y-2 text-gray-300">
+                <li
+                  class="flex items-start transform hover:translate-x-2 transition"
+                >
+                  <i class="fas fa-check-circle text-green-400 mr-2 mt-1"></i>
+                  <span>Real-time currency conversion using live API data</span>
+                </li>
+                <li
+                  class="flex items-start transform hover:translate-x-2 transition"
+                >
+                  <i class="fas fa-check-circle text-green-400 mr-2 mt-1"></i>
+                  <span>Integration with Currency Exchange Rate API</span>
+                </li>
+                <li
+                  class="flex items-start transform hover:translate-x-2 transition"
+                >
+                  <i class="fas fa-check-circle text-green-400 mr-2 mt-1"></i>
+                  <span>Responsive design for mobile and desktop</span>
+                </li>
+                <li
+                  class="flex items-start transform hover:translate-x-2 transition"
+                >
+                  <i class="fas fa-check-circle text-green-400 mr-2 mt-1"></i>
+                  <span>Live currency updates and accurate conversions</span>
+                </li>
+                <li
+                  class="flex items-start transform hover:translate-x-2 transition"
+                >
+                  <i class="fas fa-check-circle text-green-400 mr-2 mt-1"></i>
+                  <span>User-friendly and intuitive interface</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section
+      id="education"
+      class="py-20 bg-dark relative overflow-hidden grid-background"
+    >
+      <div class="absolute inset-0 opacity-10">
+        <div
+          class="absolute bottom-20 left-20 w-80 h-80 bg-primary rounded-full filter blur-3xl"
+        ></div>
+      </div>
+
+      <div class="max-w-6xl mx-auto px-4 relative z-10">
+        <h2
+          class="text-4xl md:text-5xl font-bold text-center mb-12 animated-text-gradient reveal-scale"
+        >
+          Education
+        </h2>
+
+        <div class="max-w-4xl mx-auto space-y-6">
+          <!-- Education 1 -->
+          <div
+            class="glass rounded-xl p-6 border-l-4 border-primary reveal-left glow transform hover:scale-105 hover:translate-x-2 transition duration-300"
+          >
+            <div class="flex items-start">
+              <i
+                class="fas fa-graduation-cap text-3xl text-primary mr-4 mt-1"
+              ></i>
+              <div class="flex-1">
+                <h3 class="text-xl font-bold text-white mb-2">
+                  IET - Dr. Ram Manohar Lohia Avadh University
+                </h3>
+                <p class="text-primary font-semibold mb-1">
+                  Bachelor of Technology in Computer Science & Engineering
+                </p>
+                <p class="text-gray-400">
+                  Ayodhya, India | 2021 – 2025 | 72.5%
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Education 2 -->
+          <div
+            class="glass rounded-xl p-6 border-l-4 border-purple-500 reveal-right glow transform hover:scale-105 hover:translate-x-2 transition duration-300"
+          >
+            <div class="flex items-start">
+              <i class="fas fa-school text-3xl text-purple-500 mr-4 mt-1"></i>
+              <div class="flex-1">
+                <h3 class="text-xl font-bold text-white mb-2">
+                  Gramodaya Inter College
+                </h3>
+                <p class="text-purple-400 font-semibold mb-1">
+                  Higher Secondary School
+                </p>
+                <p class="text-gray-400">Ayodhya | 2021 | 75.8%</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Education 3 -->
+          <div
+            class="glass rounded-xl p-6 border-l-4 border-green-500 reveal-left glow transform hover:scale-105 hover:translate-x-2 transition duration-300"
+          >
+            <div class="flex items-start">
+              <i class="fas fa-school text-3xl text-green-500 mr-4 mt-1"></i>
+              <div class="flex-1">
+                <h3 class="text-xl font-bold text-white mb-2">
+                  Gramodaya Inter College
+                </h3>
+                <p class="text-green-400 font-semibold mb-1">High School</p>
+                <p class="text-gray-400">Ayodhya | 2019 | 76.5%</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Training -->
+          <div
+            class="bg-gradient-to-r from-primary to-secondary rounded-xl p-6 text-white reveal-right glow transform hover:scale-105 hover:translate-x-2 transition duration-300 border border-primary/30"
+          >
+            <div class="flex items-start">
+              <i class="fas fa-laptop-code text-3xl mr-4 mt-1"></i>
+              <div class="flex-1">
+                <h3 class="text-xl font-bold mb-2">
+                  CETPA Infotech Private Ltd.
+                </h3>
+                <p class="font-semibold mb-1">
+                  Java Full Stack Development Training
+                </p>
+                <p class="opacity-90">Noida | Aug 2025 – Present</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section
+      id="contact"
+      class="py-20 dark-animated-gradient text-white relative overflow-hidden"
+    >
+      <div id="contact-particles" class="absolute inset-0"></div>
+
+      <div class="max-w-6xl mx-auto px-4 relative z-10">
+        <h2
+          class="text-4xl md:text-5xl font-bold text-center mb-8 neon-text reveal-scale"
+        >
+          Get In Touch
+        </h2>
+        <p
+          class="text-center text-xl mb-12 max-w-2xl mx-auto reveal text-gray-300"
+        >
+          I'm always open to discussing new projects, creative ideas, or
+          opportunities to be part of your vision.
+        </p>
+
+        <div class="flex flex-wrap justify-center gap-8 reveal">
+          <a
+            href="tel:8009471194"
+            class="flex items-center gap-3 glass px-8 py-4 rounded-full hover:scale-110 transition transform shadow-lg glow ripple border border-primary/30"
+          >
+            <i class="fas fa-phone text-2xl text-primary"></i>
+            <span class="font-semibold">8009471194</span>
+          </a>
+          <a
+            href="mailto:abhi.vishwakarma0091@gmail.com"
+            class="flex items-center gap-3 glass px-8 py-4 rounded-full hover:scale-110 transition transform shadow-lg glow ripple border border-primary/30"
+          >
+            <i class="fas fa-envelope text-2xl text-primary"></i>
+            <span class="font-semibold">Email Me</span>
+          </a>
+        </div>
+
+        <div class="flex justify-center gap-8 mt-12 reveal">
+          <a
+            href="https://linkedin.com/in/abhishek-kumar-53062923b"
+            target="_blank"
+            class="text-white hover:scale-125 transition transform glow hover:text-primary"
+          >
+            <i class="fab fa-linkedin text-5xl"></i>
+          </a>
+          <a
+            href="https://github.com/Abhishekkumar0091"
+            target="_blank"
+            class="text-white hover:scale-125 transition transform glow hover:text-primary"
+          >
+            <i class="fab fa-github text-5xl"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-gray-400 py-8 border-t border-gray-800">
+      <div class="max-w-6xl mx-auto px-4 text-center">
+        <p>&copy; 2025 Abhishek Kumar. All rights reserved.</p>
+        <p class="mt-2 text-gray-500">
+          Built with ❤️ using HTML, Tailwind CSS & JavaScript
+        </p>
+      </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button
+      id="scroll-top"
+      class="fixed bottom-8 right-8 glass text-white p-4 rounded-full shadow-lg hidden hover:bg-primary/20 transition transform hover:scale-110 glow border border-primary/30"
+    >
+      <i class="fas fa-arrow-up text-primary"></i>
+    </button>
+    <script src="./script.js"></script>
+  </body>
+</html>
